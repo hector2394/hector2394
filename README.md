@@ -43,10 +43,10 @@ I build AI applications and the backend systems around them.
 
 ### Merged pull requests
 
+- [\[REF\] Reuse DAMP search kernels in MADRID](https://github.com/aeon-toolkit/aeon/pull/4030) in aeon-toolkit/aeon
 - [fix\(workers\): preserve usage-error diagnostics and exit status](https://github.com/pytest-dev/pytest-xdist/pull/1408) in pytest-dev/pytest-xdist
 - [dotnet: add .NET 10 package and reference pages](https://github.com/tldr-pages/tldr/pull/24828) in tldr-pages/tldr
 - [fix\(sync\): skip warnings for identical recurring task edits](https://github.com/super-productivity/super-productivity/pull/11900) in super-productivity/super-productivity
-- [docs\(wiki\): document missing Wayland attention cues](https://github.com/super-productivity/super-productivity/pull/11919) in super-productivity/super-productivity
 
 ### Own projects
 
