@@ -36,10 +36,10 @@ I build AI applications and the backend systems around them.
 
 ### Opened pull requests
 
+- [Export SuperPoint with a finite keypoint limit](https://github.com/huggingface/transformers/pull/51538) in huggingface/transformers
+- [BUG: stats.linregress: preserve inference under constant offsets](https://github.com/scipy/scipy/pull/26915) in scipy/scipy
+- [\[CPU\] Fix dynamic weighted embedding bags](https://github.com/openvinotoolkit/openvino/pull/40483) in openvinotoolkit/openvino
 - [Fix callback cleanup while signals are blocked](https://github.com/matplotlib/matplotlib/pull/32691) in matplotlib/matplotlib
-- [BUG: sparse: preserve fractions in LIL and DOK scalar division](https://github.com/scipy/scipy/pull/26859) in scipy/scipy
-- [BUG: Avoid casting stale output values in np.take](https://github.com/numpy/numpy/pull/33485) in numpy/numpy
-- [BUG: stats.quantile: use expanded ranks for weighted quantile ties](https://github.com/scipy/scipy/pull/26847) in scipy/scipy
 
 ### Merged pull requests
 
