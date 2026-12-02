@@ -36,17 +36,17 @@ I build AI applications and the backend systems around them.
 
 ### Opened pull requests
 
+- [BUG: fix ufunc keyword arguments in col expressions \(GH\#72487\)](https://github.com/pandas-dev/pandas/pull/72502) in pandas-dev/pandas
+- [BigQuery: Parse single-column UNPIVOT sets](https://github.com/sqlfluff/sqlfluff/pull/9385) in sqlfluff/sqlfluff
+- [TST: run zuban on four top-level test files](https://github.com/pandas-dev/pandas-stubs/pull/2153) in pandas-dev/pandas-stubs
 - [Export SuperPoint with a finite keypoint limit](https://github.com/huggingface/transformers/pull/51538) in huggingface/transformers
-- [BUG: stats.linregress: preserve inference under constant offsets](https://github.com/scipy/scipy/pull/26915) in scipy/scipy
-- [\[CPU\] Fix dynamic weighted embedding bags](https://github.com/openvinotoolkit/openvino/pull/40483) in openvinotoolkit/openvino
-- [Fix callback cleanup while signals are blocked](https://github.com/matplotlib/matplotlib/pull/32691) in matplotlib/matplotlib
 
 ### Merged pull requests
 
+- [TST: run zuban on four top-level test files](https://github.com/pandas-dev/pandas-stubs/pull/2153) in pandas-dev/pandas-stubs
+- [\[\`pydoclint\`\] Stop parsing parameters at unknown NumPy and Google section headings \(\`DOC102\`\)](https://github.com/astral-sh/ruff/pull/30148) in astral-sh/ruff
+- [BUG: stats.quantile: use expanded ranks for weighted quantile ties](https://github.com/scipy/scipy/pull/26847) in scipy/scipy
 - [\[REF\] Reuse DAMP search kernels in MADRID](https://github.com/aeon-toolkit/aeon/pull/4030) in aeon-toolkit/aeon
-- [fix\(workers\): preserve usage-error diagnostics and exit status](https://github.com/pytest-dev/pytest-xdist/pull/1408) in pytest-dev/pytest-xdist
-- [dotnet: add .NET 10 package and reference pages](https://github.com/tldr-pages/tldr/pull/24828) in tldr-pages/tldr
-- [fix\(sync\): skip warnings for identical recurring task edits](https://github.com/super-productivity/super-productivity/pull/11900) in super-productivity/super-productivity
 
 ### Own projects
 
