@@ -36,17 +36,17 @@ I build AI applications and the backend systems around them.
 
 ### Opened pull requests
 
+- [TST: use release bounds in remaining warning checks](https://github.com/pandas-dev/pandas-stubs/pull/2160) in pandas-dev/pandas-stubs
 - [BUG: fix ufunc keyword arguments in col expressions \(GH\#72487\)](https://github.com/pandas-dev/pandas/pull/72502) in pandas-dev/pandas
 - [BigQuery: Parse single-column UNPIVOT sets](https://github.com/sqlfluff/sqlfluff/pull/9385) in sqlfluff/sqlfluff
 - [TST: run zuban on four top-level test files](https://github.com/pandas-dev/pandas-stubs/pull/2153) in pandas-dev/pandas-stubs
-- [Export SuperPoint with a finite keypoint limit](https://github.com/huggingface/transformers/pull/51538) in huggingface/transformers
 
 ### Merged pull requests
 
-- [TST: run zuban on four top-level test files](https://github.com/pandas-dev/pandas-stubs/pull/2153) in pandas-dev/pandas-stubs
-- [\[\`pydoclint\`\] Stop parsing parameters at unknown NumPy and Google section headings \(\`DOC102\`\)](https://github.com/astral-sh/ruff/pull/30148) in astral-sh/ruff
-- [BUG: stats.quantile: use expanded ranks for weighted quantile ties](https://github.com/scipy/scipy/pull/26847) in scipy/scipy
-- [\[REF\] Reuse DAMP search kernels in MADRID](https://github.com/aeon-toolkit/aeon/pull/4030) in aeon-toolkit/aeon
+- [refactor\(electron\): extract and test before-close hold handlers](https://github.com/super-productivity/super-productivity/pull/11882) in super-productivity/super-productivity
+- [fix\(schedule\): preserve booked end times while tracking \#11862](https://github.com/super-productivity/super-productivity/pull/11865) in super-productivity/super-productivity
+- [fix\(nav\): link to recurring tasks from the repeat dialog](https://github.com/super-productivity/super-productivity/pull/11775) in super-productivity/super-productivity
+- [TST: use release bounds in remaining warning checks](https://github.com/pandas-dev/pandas-stubs/pull/2160) in pandas-dev/pandas-stubs
 
 ### Own projects
 
