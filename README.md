@@ -43,10 +43,10 @@ I build AI applications and the backend systems around them.
 
 ### Merged pull requests
 
+- [Preserve subnormal inverse-beta roots in Fisher F quantiles](https://github.com/boostorg/math/pull/1667) in boostorg/math
 - [refactor\(electron\): extract and test before-close hold handlers](https://github.com/super-productivity/super-productivity/pull/11882) in super-productivity/super-productivity
 - [fix\(schedule\): preserve booked end times while tracking \#11862](https://github.com/super-productivity/super-productivity/pull/11865) in super-productivity/super-productivity
 - [fix\(nav\): link to recurring tasks from the repeat dialog](https://github.com/super-productivity/super-productivity/pull/11775) in super-productivity/super-productivity
-- [TST: use release bounds in remaining warning checks](https://github.com/pandas-dev/pandas-stubs/pull/2160) in pandas-dev/pandas-stubs
 
 ### Own projects
 
