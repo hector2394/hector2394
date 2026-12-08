@@ -36,10 +36,10 @@ I build AI applications and the backend systems around them.
 
 ### Opened pull requests
 
+- [Preserve parser diagnostic order during yield recovery](https://github.com/astral-sh/ruff/pull/31636) in astral-sh/ruff
 - [TST: use release bounds in remaining warning checks](https://github.com/pandas-dev/pandas-stubs/pull/2160) in pandas-dev/pandas-stubs
 - [BUG: fix ufunc keyword arguments in col expressions \(GH\#72487\)](https://github.com/pandas-dev/pandas/pull/72502) in pandas-dev/pandas
 - [BigQuery: Parse single-column UNPIVOT sets](https://github.com/sqlfluff/sqlfluff/pull/9385) in sqlfluff/sqlfluff
-- [TST: run zuban on four top-level test files](https://github.com/pandas-dev/pandas-stubs/pull/2153) in pandas-dev/pandas-stubs
 
 ### Merged pull requests
 
