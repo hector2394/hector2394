@@ -36,17 +36,17 @@ I build AI applications and the backend systems around them.
 
 ### Opened pull requests
 
-- [Preserve parser diagnostic order during yield recovery](https://github.com/astral-sh/ruff/pull/31636) in astral-sh/ruff
+- [fix\(electron\): keep Pomodoro time in the macOS tray \#12194](https://github.com/super-productivity/super-productivity/pull/12395) in super-productivity/super-productivity
+- [Sort parser diagnostics before merging them with lexer errors](https://github.com/astral-sh/ruff/pull/31636) in astral-sh/ruff
 - [TST: use release bounds in remaining warning checks](https://github.com/pandas-dev/pandas-stubs/pull/2160) in pandas-dev/pandas-stubs
 - [BUG: fix ufunc keyword arguments in col expressions \(GH\#72487\)](https://github.com/pandas-dev/pandas/pull/72502) in pandas-dev/pandas
-- [BigQuery: Parse single-column UNPIVOT sets](https://github.com/sqlfluff/sqlfluff/pull/9385) in sqlfluff/sqlfluff
 
 ### Merged pull requests
 
+- [Sort parser diagnostics before merging them with lexer errors](https://github.com/astral-sh/ruff/pull/31636) in astral-sh/ruff
 - [BigQuery: Parse single-column UNPIVOT sets](https://github.com/sqlfluff/sqlfluff/pull/9385) in sqlfluff/sqlfluff
 - [Preserve subnormal inverse-beta roots in Fisher F quantiles](https://github.com/boostorg/math/pull/1667) in boostorg/math
 - [refactor\(electron\): extract and test before-close hold handlers](https://github.com/super-productivity/super-productivity/pull/11882) in super-productivity/super-productivity
-- [fix\(schedule\): preserve booked end times while tracking \#11862](https://github.com/super-productivity/super-productivity/pull/11865) in super-productivity/super-productivity
 
 ### Own projects
 
