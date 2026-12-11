@@ -1,36 +1,37 @@
-<div align="center">
+![Héctor Jiménez Palomo · AI Engineer](./assets/horizon.svg)
 
-# AI Engineer
+I’m an AI engineer at **Astrafy**. I build AI agents and test whether they find the right documents and answer questions accurately.
 
-Agents · RAG · Evaluation
-
-I build AI applications and the backend systems around them.
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/hectorjimenezpalomo/) · [Open source](#open-source) · Google Cloud Certified Professional Agentic Architect
 
 ## Selected work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/hector2394/StudyAgent">StudyAgent</a></h3>
-      <p>A self-hosted RAG assistant for private documents. Ask questions with source metadata, generate quizzes and flashcards, and return to saved conversations.</p>
-      <p>Asynchronous ingestion, pgvector retrieval, five validated tools, user-scoped access controls and a local MCP server.</p>
-      <p><sub>TypeScript · Python · PostgreSQL · pgvector</sub></p>
-      <a href="https://github.com/hector2394/StudyAgent/blob/main/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/hector2394/StudyAgent/blob/main/docs/setup.md">Setup</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Layeh's Market</h3>
-      <p>An independent software project for an ARK gaming community. I develop and maintain its Python automation and TypeScript web application.</p>
-      <p>Ticketing, community operations, authentication, order management and payment integrations.</p>
-      <p><sub>Python · TypeScript · Next.js · PostgreSQL</sub></p>
-    </td>
-  </tr>
-</table>
+### [StudyAgent](https://github.com/hector2394/StudyAgent)
 
-<sub>StudyAgent includes TypeScript/Python evaluation harnesses. A public evaluation corpus and measured quality baseline are still planned. <a href="https://github.com/hector2394/StudyAgent/blob/main/evals/README.md">Explore the evaluation tooling.</a></sub>
+A self-hosted study assistant for private PDFs. Ask a question, see which document and page the answer came from, or generate flashcards.
 
-## Activity
+I use PostgreSQL and pgvector for retrieval. I wrote evaluation tools in Python and TypeScript to compare how different search strategies affect answer quality and latency.
+
+[Architecture](https://github.com/hector2394/StudyAgent/blob/main/ARCHITECTURE.md) · [Evaluation](https://github.com/hector2394/StudyAgent/blob/main/evals/README.md) · [Run locally](https://github.com/hector2394/StudyAgent/blob/main/docs/setup.md)
+
+### [DeskFlow](https://github.com/hector2394/ReservaEscritorios)
+
+Teams can see which desks are free on a live floor plan and reserve one for the day. I built the app with Next.js, TypeScript and Supabase.
+
+### Layeh's Market
+
+I automate support tickets in Python and maintain the TypeScript storefront that handles orders and payments for an ARK gaming community.
+
+## Open source
+
+[**80+ merged pull requests**](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ahector2394+-user%3Ahector2394+is%3Apublic&type=pullrequests) across **20 projects**.
+
+- [Ruff](https://github.com/astral-sh/ruff/pull/31636) · Kept syntax errors in source order when the parser and lexer both report problems.
+- [SciPy](https://github.com/scipy/scipy/pull/26847) · Fixed tie-breaking so weighted quantiles agree with the equivalent repeated sample.
+- [SQLFluff](https://github.com/sqlfluff/sqlfluff/pull/9385) · Added support for single-column `UNPIVOT` sets in BigQuery.
+
+<details>
+<summary>Recent pull requests and project updates</summary>
 
 <!-- activity:start -->
 
@@ -57,10 +58,4 @@ I build AI applications and the backend systems around them.
 
 <!-- activity:end -->
 
-## Toolkit
-
-<p>
-  <kbd>Python</kbd> &nbsp; <kbd>TypeScript</kbd> &nbsp; <kbd>PostgreSQL</kbd> &nbsp; <kbd>Google Cloud</kbd> &nbsp; <kbd>Terraform</kbd>
-</p>
-
-Agent tools · RAG · Evaluation · Google ADK · MCP · CI/CD
+</details>
