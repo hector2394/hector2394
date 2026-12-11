@@ -1,39 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 244" width="1024" height="244">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 216" width="1024" height="216">
   <title>Héctor Jiménez Palomo · AI Engineer</title>
+  <rect width="1024" height="216" rx="10" fill="#060709"/>
+  <text x="50" y="106" fill="#fafafa" font-family="Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-2.2">Héctor Jiménez Palomo</text>
+  <text x="53" y="156" fill="#91baff" font-family="Consolas, monospace" font-size="31">AI Engineer</text>
   <defs>
-    <radialGradient id="sky" cx="80%" cy="63%" r="66%" gradientTransform="translate(0 -.63) scale(1 2)">
-      <stop stop-color="#fc9679"/><stop offset=".24" stop-color="#854369"/><stop offset=".55" stop-color="#302857"/><stop offset="1" stop-color="#10162e"/>
-    </radialGradient>
-    <linearGradient id="sun" x2="0" y2="1">
-      <stop stop-color="#fff5ce"/><stop offset="1" stop-color="#ffab70"/>
-    </linearGradient>
-    <linearGradient id="ink">
-      <stop stop-color="#917cff" stop-opacity="0"/><stop offset=".45" stop-color="#ac94ff"/><stop offset=".8" stop-color="#ffb996"/><stop offset="1" stop-color="#eb87ba"/>
-    </linearGradient>
-    <path id="ridge" d="M0 238 Q120 192 245 225 T523 208 C655 153 676 102 781 152 S930 76 1030 91 V260 H0Z"/>
-    <path id="star" d="M0-7 Q0 0 6 0 Q0 0 0 7 Q0 0-6 0 Q0 0 0-7"/>
-    <clipPath id="frame"><rect width="1024" height="244" rx="18"/></clipPath>
+    <path id="u" d="M -96 -66 Q 0 54 96 -42"/>
+    <path id="v" d="M 36 -36 Q 0 -18 -36 72"/>
   </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1024" height="244" fill="url(#sky)"/>
-    <g fill="none" stroke="#ffd4ba" stroke-opacity=".35">
-      <circle cx="818" cy="127" r="87"/><circle cx="818" cy="127" r="116" stroke-dasharray="2 5"/>
-    </g>
-    <g fill="#fff3da">
-      <use xlink:href="#star" x="666" y="71"/><use xlink:href="#star" x="942" y="38"/>
-      <path d="M104 37h2m377 19h2m90-28h2m54 83h2m74-78h2m45 63h2m144-50h2m79 19h2m-418 132h2" stroke="#ffdfce" stroke-width="2"/>
-    </g>
-    <circle cx="818" cy="127" r="64" fill="url(#sun)"/>
-    <path d="M500 240 Q650 90 748 149 C843 205 869 70 1024 69 V244H500" fill="#723969"/>
-    <g fill="#181935" stroke="url(#ink)" stroke-width="1.5">
-      <use xlink:href="#ridge" fill="#362554"/>
-      <use xlink:href="#ridge" y="9"/><use xlink:href="#ridge" y="18"/><use xlink:href="#ridge" y="27"/>
-      <use xlink:href="#ridge" y="36"/><use xlink:href="#ridge" y="45"/><use xlink:href="#ridge" y="54"/>
-      <use xlink:href="#ridge" y="63"/><use xlink:href="#ridge" y="72"/><use xlink:href="#ridge" y="81"/>
-    </g>
-    <path d="M380 250 C646 243 750 124 864 180 S988 221 1030 194 V255Z" fill="#10162e" stroke="url(#ink)" stroke-width="2"/>
-    <text x="54" y="121" fill="#fff9f1" font-family="Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-2">Héctor Jiménez Palomo</text>
-    <path d="M57 162h42" stroke="#ffb197" stroke-width="4"/>
-    <text x="116" y="172" fill="#ffceb5" font-family="monospace" font-size="30" font-weight="bold" letter-spacing="4">AI ENGINEER</text>
+  <g transform="translate(840 123)" fill="none" stroke="#525e71" stroke-width="1.25">
+    <use xlink:href="#u" x="36" y="-36"/><use xlink:href="#u" x="30" y="-32.5"/>
+    <use xlink:href="#u" x="24" y="-28"/><use xlink:href="#u" x="18" y="-22.5"/>
+    <use xlink:href="#u" x="12" y="-16"/><use xlink:href="#u" x="6" y="-8.5"/>
+    <use xlink:href="#u" x="-6" y="9.5"/><use xlink:href="#u" x="-12" y="20"/>
+    <use xlink:href="#u" x="-18" y="31.5"/><use xlink:href="#u" x="-24" y="44"/>
+    <use xlink:href="#u" x="-30" y="57.5"/><use xlink:href="#u" x="-36" y="72"/>
+    <use xlink:href="#v" x="-96" y="-66"/><use xlink:href="#v" x="-80" y="-47.5"/>
+    <use xlink:href="#v" x="-64" y="-32"/><use xlink:href="#v" x="-48" y="-19.5"/>
+    <use xlink:href="#v" x="-32" y="-10"/><use xlink:href="#v" x="-16" y="-3.5"/>
+    <use xlink:href="#v" x="16" y="0.5"/><use xlink:href="#v" x="32" y="-2"/>
+    <use xlink:href="#v" x="48" y="-7.5"/><use xlink:href="#v" x="64" y="-16"/>
+    <use xlink:href="#v" x="80" y="-27.5"/><use xlink:href="#v" x="96" y="-42"/>
+    <use xlink:href="#v" stroke="#91baff"/><use xlink:href="#u" stroke="#91baff"/>
   </g>
 </svg>
