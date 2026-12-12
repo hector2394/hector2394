@@ -37,10 +37,10 @@ I automate support tickets in Python and maintain the TypeScript storefront that
 
 ### Opened pull requests
 
-- [fix\(electron\): keep Pomodoro time in the macOS tray \#12194](https://github.com/super-productivity/super-productivity/pull/12395) in super-productivity/super-productivity
-- [Sort parser diagnostics before merging them with lexer errors](https://github.com/astral-sh/ruff/pull/31636) in astral-sh/ruff
-- [TST: use release bounds in remaining warning checks](https://github.com/pandas-dev/pandas-stubs/pull/2160) in pandas-dev/pandas-stubs
-- [BUG: fix ufunc keyword arguments in col expressions \(GH\#72487\)](https://github.com/pandas-dev/pandas/pull/72502) in pandas-dev/pandas
+- [feat\(ingest\): store imported evidence and input reservations in SQLite](https://github.com/hector2394/faultbook/pull/6) in hector2394/faultbook
+- [feat\(ingest\): read and reconcile offline OTLP evidence](https://github.com/hector2394/faultbook/pull/5) in hector2394/faultbook
+- [feat\(frontend\): map examples and explore imported traces](https://github.com/hector2394/faultbook/pull/4) in hector2394/faultbook
+- [feat\(frontend\): add the offline judge review prototype](https://github.com/hector2394/faultbook/pull/3) in hector2394/faultbook
 
 ### Merged pull requests
 
@@ -51,10 +51,10 @@ I automate support tickets in Python and maintain the TypeScript storefront that
 
 ### Own projects
 
+- Updated [hector2394/faultbook](https://github.com/hector2394/faultbook)
+- Created [hector2394/faultbook](https://github.com/hector2394/faultbook)
 - Updated [hector2394/ArkLogs](https://github.com/hector2394/ArkLogs)
 - Updated [hector2394/StudyAgent](https://github.com/hector2394/StudyAgent)
-- Created [hector2394/StudyAgent](https://github.com/hector2394/StudyAgent)
-- Updated [hector2394/ReservaEscritorios](https://github.com/hector2394/ReservaEscritorios)
 
 <!-- activity:end -->
 
