@@ -37,17 +37,17 @@ I automate support tickets in Python and maintain the TypeScript storefront that
 
 ### Opened pull requests
 
+- [MAINT: tools: recognize varied co-author trailers in release author l…](https://github.com/scipy/scipy/pull/27154) in scipy/scipy
+- [feat\(ingest\): import JSONL with confirmed field mappings](https://github.com/hector2394/faultbook/pull/7) in hector2394/faultbook
 - [feat\(ingest\): store imported evidence and input reservations in SQLite](https://github.com/hector2394/faultbook/pull/6) in hector2394/faultbook
 - [feat\(ingest\): read and reconcile offline OTLP evidence](https://github.com/hector2394/faultbook/pull/5) in hector2394/faultbook
-- [feat\(frontend\): map examples and explore imported traces](https://github.com/hector2394/faultbook/pull/4) in hector2394/faultbook
-- [feat\(frontend\): add the offline judge review prototype](https://github.com/hector2394/faultbook/pull/3) in hector2394/faultbook
 
 ### Merged pull requests
 
-- [Sort parser diagnostics before merging them with lexer errors](https://github.com/astral-sh/ruff/pull/31636) in astral-sh/ruff
-- [BigQuery: Parse single-column UNPIVOT sets](https://github.com/sqlfluff/sqlfluff/pull/9385) in sqlfluff/sqlfluff
-- [Preserve subnormal inverse-beta roots in Fisher F quantiles](https://github.com/boostorg/math/pull/1667) in boostorg/math
-- [refactor\(electron\): extract and test before-close hold handlers](https://github.com/super-productivity/super-productivity/pull/11882) in super-productivity/super-productivity
+- [feat\(ingest\): import JSONL with confirmed field mappings](https://github.com/hector2394/faultbook/pull/7) in hector2394/faultbook
+- [feat\(ingest\): read and reconcile offline OTLP evidence](https://github.com/hector2394/faultbook/pull/5) in hector2394/faultbook
+- [feat\(ingest\): store imported evidence and input reservations in SQLite](https://github.com/hector2394/faultbook/pull/6) in hector2394/faultbook
+- [feat\(frontend\): map examples and explore imported traces](https://github.com/hector2394/faultbook/pull/4) in hector2394/faultbook
 
 ### Own projects
 
