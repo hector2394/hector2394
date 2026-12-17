@@ -37,17 +37,17 @@ I automate support tickets in Python and maintain the TypeScript storefront that
 
 ### Opened pull requests
 
+- [fix: address code audit findings across merged PRs](https://github.com/hector2394/faultbook/pull/11) in hector2394/faultbook
 - [Reuse cached module imports in local shadowing checks](https://github.com/PyCQA/flake8-bugbear/pull/709) in PyCQA/flake8-bugbear
 - [feat\(judges\): freeze and run local checks on development traces](https://github.com/hector2394/faultbook/pull/10) in hector2394/faultbook
 - [feat\(review\): label development executions and group failure notes](https://github.com/hector2394/faultbook/pull/9) in hector2394/faultbook
-- [feat\(ingest\): add offline import and evidence review](https://github.com/hector2394/faultbook/pull/8) in hector2394/faultbook
 
 ### Merged pull requests
 
-- [feat\(ingest\): add offline import and evidence review](https://github.com/hector2394/faultbook/pull/8) in hector2394/faultbook
-- [feat\(ingest\): import JSONL with confirmed field mappings](https://github.com/hector2394/faultbook/pull/7) in hector2394/faultbook
-- [feat\(ingest\): read and reconcile offline OTLP evidence](https://github.com/hector2394/faultbook/pull/5) in hector2394/faultbook
-- [feat\(ingest\): store imported evidence and input reservations in SQLite](https://github.com/hector2394/faultbook/pull/6) in hector2394/faultbook
+- [feat\(judges\): freeze and run local checks on development traces](https://github.com/hector2394/faultbook/pull/10) in hector2394/faultbook
+- [feat\(review\): label development executions and group failure notes](https://github.com/hector2394/faultbook/pull/9) in hector2394/faultbook
+- [fix: address code audit findings across merged PRs](https://github.com/hector2394/faultbook/pull/11) in hector2394/faultbook
+- [Reuse cached module imports in local shadowing checks](https://github.com/PyCQA/flake8-bugbear/pull/709) in PyCQA/flake8-bugbear
 
 ### Own projects
 
