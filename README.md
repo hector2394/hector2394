@@ -44,10 +44,10 @@ I automate support tickets in Python and maintain the TypeScript storefront that
 
 ### Merged pull requests
 
+- [fix\(sync-ui\): honor ISO format for device last-seen timestamps](https://github.com/super-productivity/super-productivity/pull/11543) in super-productivity/super-productivity
 - [feat\(judges\): freeze and run local checks on development traces](https://github.com/hector2394/faultbook/pull/10) in hector2394/faultbook
 - [feat\(review\): label development executions and group failure notes](https://github.com/hector2394/faultbook/pull/9) in hector2394/faultbook
 - [fix: address code audit findings across merged PRs](https://github.com/hector2394/faultbook/pull/11) in hector2394/faultbook
-- [Reuse cached module imports in local shadowing checks](https://github.com/PyCQA/flake8-bugbear/pull/709) in PyCQA/flake8-bugbear
 
 ### Own projects
 
