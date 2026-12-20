@@ -37,10 +37,10 @@ I automate support tickets in Python and maintain the TypeScript storefront that
 
 ### Opened pull requests
 
+- [TYP: Support Boolean list and array comparisons for Index\[bool\]](https://github.com/pandas-dev/pandas-stubs/pull/2210) in pandas-dev/pandas-stubs
 - [fix: address code audit findings across merged PRs](https://github.com/hector2394/faultbook/pull/11) in hector2394/faultbook
 - [Reuse cached module imports in local shadowing checks](https://github.com/PyCQA/flake8-bugbear/pull/709) in PyCQA/flake8-bugbear
 - [feat\(judges\): freeze and run local checks on development traces](https://github.com/hector2394/faultbook/pull/10) in hector2394/faultbook
-- [feat\(review\): label development executions and group failure notes](https://github.com/hector2394/faultbook/pull/9) in hector2394/faultbook
 
 ### Merged pull requests
 
