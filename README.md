@@ -44,10 +44,10 @@ I automate support tickets in Python and maintain the TypeScript storefront that
 
 ### Merged pull requests
 
+- [fix: keep import and review usable with real traces](https://github.com/hector2394/faultbook/pull/12) in hector2394/faultbook
+- [fix\(electron\): keep Pomodoro time in the macOS tray \#12194](https://github.com/super-productivity/super-productivity/pull/12395) in super-productivity/super-productivity
 - [fix\(sync-ui\): honor ISO format for device last-seen timestamps](https://github.com/super-productivity/super-productivity/pull/11543) in super-productivity/super-productivity
 - [feat\(judges\): freeze and run local checks on development traces](https://github.com/hector2394/faultbook/pull/10) in hector2394/faultbook
-- [feat\(review\): label development executions and group failure notes](https://github.com/hector2394/faultbook/pull/9) in hector2394/faultbook
-- [fix: address code audit findings across merged PRs](https://github.com/hector2394/faultbook/pull/11) in hector2394/faultbook
 
 ### Own projects
 
