@@ -37,17 +37,17 @@ I automate support tickets in Python and maintain the TypeScript storefront that
 
 ### Opened pull requests
 
+- [build: set the release version to 0.2.0](https://github.com/hector2394/faultbook/pull/15) in hector2394/faultbook
 - [feat: ask a paid model after its cost is approved](https://github.com/hector2394/faultbook/pull/14) in hector2394/faultbook
 - [feat: test a frozen judge on inputs nobody has seen](https://github.com/hector2394/faultbook/pull/13) in hector2394/faultbook
 - [fix: keep import and review usable with real traces](https://github.com/hector2394/faultbook/pull/12) in hector2394/faultbook
-- [TYP: Support Boolean list and array comparisons for Index\[bool\]](https://github.com/pandas-dev/pandas-stubs/pull/2210) in pandas-dev/pandas-stubs
 
 ### Merged pull requests
 
+- [build: set the release version to 0.2.0](https://github.com/hector2394/faultbook/pull/15) in hector2394/faultbook
+- [feat: ask a paid model after its cost is approved](https://github.com/hector2394/faultbook/pull/14) in hector2394/faultbook
+- [feat: test a frozen judge on inputs nobody has seen](https://github.com/hector2394/faultbook/pull/13) in hector2394/faultbook
 - [fix: keep import and review usable with real traces](https://github.com/hector2394/faultbook/pull/12) in hector2394/faultbook
-- [fix\(electron\): keep Pomodoro time in the macOS tray \#12194](https://github.com/super-productivity/super-productivity/pull/12395) in super-productivity/super-productivity
-- [fix\(sync-ui\): honor ISO format for device last-seen timestamps](https://github.com/super-productivity/super-productivity/pull/11543) in super-productivity/super-productivity
-- [feat\(judges\): freeze and run local checks on development traces](https://github.com/hector2394/faultbook/pull/10) in hector2394/faultbook
 
 ### Own projects
 
