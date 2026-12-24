@@ -37,17 +37,17 @@ I automate support tickets in Python and maintain the TypeScript storefront that
 
 ### Opened pull requests
 
-- [build: set the release version to 0.2.0](https://github.com/hector2394/faultbook/pull/15) in hector2394/faultbook
-- [feat: ask a paid model after its cost is approved](https://github.com/hector2394/faultbook/pull/14) in hector2394/faultbook
-- [feat: test a frozen judge on inputs nobody has seen](https://github.com/hector2394/faultbook/pull/13) in hector2394/faultbook
-- [fix: keep import and review usable with real traces](https://github.com/hector2394/faultbook/pull/12) in hector2394/faultbook
+- [fix\(package\): ship license notices for the bundled libraries](https://github.com/hector2394/faultbook/pull/19) in hector2394/faultbook
+- [ci\(demo\): publish the static demo from GitHub Actions](https://github.com/hector2394/faultbook/pull/18) in hector2394/faultbook
+- [fix\(frontend\): stop calling workspace data fictional in the page source](https://github.com/hector2394/faultbook/pull/17) in hector2394/faultbook
+- [feat\(demo\): explain faultbook to visitors of the static demo](https://github.com/hector2394/faultbook/pull/16) in hector2394/faultbook
 
 ### Merged pull requests
 
+- [feat\(tasks\): duplicate selected tasks in place](https://github.com/super-productivity/super-productivity/pull/11779) in super-productivity/super-productivity
+- [fix\(frontend\): stop calling workspace data fictional in the page source](https://github.com/hector2394/faultbook/pull/17) in hector2394/faultbook
+- [feat\(demo\): explain faultbook to visitors of the static demo](https://github.com/hector2394/faultbook/pull/16) in hector2394/faultbook
 - [build: set the release version to 0.2.0](https://github.com/hector2394/faultbook/pull/15) in hector2394/faultbook
-- [feat: ask a paid model after its cost is approved](https://github.com/hector2394/faultbook/pull/14) in hector2394/faultbook
-- [feat: test a frozen judge on inputs nobody has seen](https://github.com/hector2394/faultbook/pull/13) in hector2394/faultbook
-- [fix: keep import and review usable with real traces](https://github.com/hector2394/faultbook/pull/12) in hector2394/faultbook
 
 ### Own projects
 
