@@ -39,17 +39,17 @@ Two agents answer **42 MWh** after a failed lookup. One retries and finds a read
 
 ### Opened pull requests
 
-- [fix\(package\): ship license notices for the bundled libraries](https://github.com/hector2394/faultbook/pull/19) in hector2394/faultbook
-- [ci\(demo\): publish the static demo from GitHub Actions](https://github.com/hector2394/faultbook/pull/18) in hector2394/faultbook
-- [fix\(frontend\): stop calling workspace data fictional in the page source](https://github.com/hector2394/faultbook/pull/17) in hector2394/faultbook
-- [feat\(demo\): explain faultbook to visitors of the static demo](https://github.com/hector2394/faultbook/pull/16) in hector2394/faultbook
+- [build: set the release version to 0.3.0](https://github.com/hector2394/faultbook/pull/23) in hector2394/faultbook
+- [Skip anchors without a positive in batch-hard triplet losses](https://github.com/huggingface/sentence-transformers/pull/4744) in huggingface/sentence-transformers
+- [feat\(judges\): compare two frozen judges in one blind test](https://github.com/hector2394/faultbook/pull/22) in hector2394/faultbook
+- [docs: report the first live paid judge check](https://github.com/hector2394/faultbook/pull/21) in hector2394/faultbook
 
 ### Merged pull requests
 
-- [feat\(tasks\): duplicate selected tasks in place](https://github.com/super-productivity/super-productivity/pull/11779) in super-productivity/super-productivity
-- [fix\(frontend\): stop calling workspace data fictional in the page source](https://github.com/hector2394/faultbook/pull/17) in hector2394/faultbook
-- [feat\(demo\): explain faultbook to visitors of the static demo](https://github.com/hector2394/faultbook/pull/16) in hector2394/faultbook
-- [build: set the release version to 0.2.0](https://github.com/hector2394/faultbook/pull/15) in hector2394/faultbook
+- [build: set the release version to 0.3.0](https://github.com/hector2394/faultbook/pull/23) in hector2394/faultbook
+- [feat\(judges\): compare two frozen judges in one blind test](https://github.com/hector2394/faultbook/pull/22) in hector2394/faultbook
+- [docs: report the first live paid judge check](https://github.com/hector2394/faultbook/pull/21) in hector2394/faultbook
+- [docs: follow a false pass from the trace to the judge report](https://github.com/hector2394/faultbook/pull/20) in hector2394/faultbook
 
 ### Own projects
 
