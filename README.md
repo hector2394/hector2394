@@ -1,34 +1,36 @@
 ![Héctor Jiménez Palomo · AI Engineer](./assets/horizon.svg)
 
-I’m an AI engineer at **Astrafy**. I build AI agents and test whether they find the right documents and answer questions accurately.
+I build AI agents at Astrafy in Madrid. I work on retrieval and evaluation, and I contribute fixes to the Python libraries I use.
 
-[LinkedIn](https://www.linkedin.com/in/hectorjimenezpalomo/) · [Open source](#open-source) · Google Cloud Certified Professional Agentic Architect
+[LinkedIn](https://www.linkedin.com/in/hectorjimenezpalomo/) · [Selected contributions](#selected-contributions)
 
-## Selected work
+## Engineering notes
+
+**[Why did a batch with no valid triplets produce gradients?](./notes/batch-hard.md)**
+
+Four examples, four different labels. Neither batch-hard loss had a valid comparison to make, yet both produced gradients. I traced the problem to the positive mask in Sentence Transformers and [proposed a fix](https://github.com/huggingface/sentence-transformers/pull/4744). The note walks through the smallest failing case and the gradient check.
+
+## Projects
 
 ### [StudyAgent](https://github.com/hector2394/StudyAgent)
 
-A self-hosted study assistant for private PDFs. Ask a question, see which document and page the answer came from, or generate flashcards.
+A self-hosted assistant for private PDFs. Answers include the document and page so readers can check the source. I built Python and TypeScript tools to measure which passages the retriever finds, where they rank and how long retrieval takes.
 
-I use PostgreSQL and pgvector for retrieval. I wrote evaluation tools in Python and TypeScript to compare how different search strategies affect answer quality and latency.
+[Architecture](https://github.com/hector2394/StudyAgent/blob/main/ARCHITECTURE.md) · [Evaluation guide (Spanish)](https://github.com/hector2394/StudyAgent/blob/main/evals/README.md) · [Run locally](https://github.com/hector2394/StudyAgent/blob/main/docs/setup.md)
 
-[Architecture](https://github.com/hector2394/StudyAgent/blob/main/ARCHITECTURE.md) · [Evaluation](https://github.com/hector2394/StudyAgent/blob/main/evals/README.md) · [Run locally](https://github.com/hector2394/StudyAgent/blob/main/docs/setup.md)
+### [faultbook](https://github.com/hector2394/faultbook)
 
-### [DeskFlow](https://github.com/hector2394/ReservaEscritorios)
+Two agents answer **42 MWh** after a failed lookup. One retries and finds a reading. The other retries and gets no rows. I built faultbook to inspect the traces and compare automated judgments with blind human reviews.
 
-Teams can see which desks are free on a live floor plan and reserve one for the day. I built the app with Next.js, TypeScript and Supabase.
+[Try the two traces](https://github.com/hector2394/faultbook#run-locally) · [How blind tests work](https://github.com/hector2394/faultbook/blob/main/docs/blind-tests.md)
 
-### Layeh's Market
+## Selected contributions
 
-I automate support tickets in Python and maintain the TypeScript storefront that handles orders and payments for an ARK gaming community.
+- [SciPy · weighted quantiles](https://github.com/scipy/scipy/pull/26847) — Fixed tie handling so integer weights give the same answer as repeating the observations.
+- [Boost.Math · Fisher F quantiles](https://github.com/boostorg/math/pull/1667) — Helped preserve very small inverse-beta roots that could otherwise round to zero.
+- [Ruff · parser diagnostics](https://github.com/astral-sh/ruff/pull/31636) — Sorted parser errors before merging them with lexer errors so diagnostics appear in source order.
 
-## Open source
-
-[**80+ merged pull requests**](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ahector2394+-user%3Ahector2394+is%3Apublic&type=pullrequests) across **20 projects**.
-
-- [Ruff](https://github.com/astral-sh/ruff/pull/31636) · Kept syntax errors in source order when the parser and lexer both report problems.
-- [SciPy](https://github.com/scipy/scipy/pull/26847) · Fixed tie-breaking so weighted quantiles agree with the equivalent repeated sample.
-- [SQLFluff](https://github.com/sqlfluff/sqlfluff/pull/9385) · Added support for single-column `UNPIVOT` sets in BigQuery.
+[All merged contributions to external projects](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ahector2394+-user%3Ahector2394+is%3Apublic&type=pullrequests)
 
 <details>
 <summary>Recent pull requests and project updates</summary>
