@@ -39,17 +39,17 @@ Two agents answer **42 MWh** after a failed lookup. One retries and finds a read
 
 ### Opened pull requests
 
+- [perf\(review\): speed up local review and keep evidence in reach](https://github.com/hector2394/faultbook/pull/25) in hector2394/faultbook
+- [build: release faultbook 1.0.0 with a reproducible ADK case study](https://github.com/hector2394/faultbook/pull/24) in hector2394/faultbook
 - [build: set the release version to 0.3.0](https://github.com/hector2394/faultbook/pull/23) in hector2394/faultbook
 - [Skip anchors without a positive in batch-hard triplet losses](https://github.com/huggingface/sentence-transformers/pull/4744) in huggingface/sentence-transformers
-- [feat\(judges\): compare two frozen judges in one blind test](https://github.com/hector2394/faultbook/pull/22) in hector2394/faultbook
-- [docs: report the first live paid judge check](https://github.com/hector2394/faultbook/pull/21) in hector2394/faultbook
 
 ### Merged pull requests
 
+- [build: release faultbook 1.0.0 with a reproducible ADK case study](https://github.com/hector2394/faultbook/pull/24) in hector2394/faultbook
 - [build: set the release version to 0.3.0](https://github.com/hector2394/faultbook/pull/23) in hector2394/faultbook
 - [feat\(judges\): compare two frozen judges in one blind test](https://github.com/hector2394/faultbook/pull/22) in hector2394/faultbook
 - [docs: report the first live paid judge check](https://github.com/hector2394/faultbook/pull/21) in hector2394/faultbook
-- [docs: follow a false pass from the trace to the judge report](https://github.com/hector2394/faultbook/pull/20) in hector2394/faultbook
 
 ### Own projects
 
