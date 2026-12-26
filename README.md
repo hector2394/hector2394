@@ -39,10 +39,10 @@ Two agents answer **42 MWh** after a failed lookup. One retries and finds a read
 
 ### Opened pull requests
 
+- [feat\(comparison\): compare saved runs and validate judge results](https://github.com/hector2394/faultbook/pull/26) in hector2394/faultbook
 - [perf\(review\): speed up local review and keep evidence in reach](https://github.com/hector2394/faultbook/pull/25) in hector2394/faultbook
 - [build: release faultbook 1.0.0 with a reproducible ADK case study](https://github.com/hector2394/faultbook/pull/24) in hector2394/faultbook
 - [build: set the release version to 0.3.0](https://github.com/hector2394/faultbook/pull/23) in hector2394/faultbook
-- [Skip anchors without a positive in batch-hard triplet losses](https://github.com/huggingface/sentence-transformers/pull/4744) in huggingface/sentence-transformers
 
 ### Merged pull requests
 
