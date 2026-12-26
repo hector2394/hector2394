@@ -39,10 +39,10 @@ Two agents answer **42 MWh** after a failed lookup. One retries and finds a read
 
 ### Opened pull requests
 
-- [feat\(comparison\): compare saved runs and validate judge results](https://github.com/hector2394/faultbook/pull/26) in hector2394/faultbook
-- [perf\(review\): speed up local review and keep evidence in reach](https://github.com/hector2394/faultbook/pull/25) in hector2394/faultbook
-- [build: release faultbook 1.0.0 with a reproducible ADK case study](https://github.com/hector2394/faultbook/pull/24) in hector2394/faultbook
-- [build: set the release version to 0.3.0](https://github.com/hector2394/faultbook/pull/23) in hector2394/faultbook
+- [fix: weight validation losses by the number of windows](https://github.com/Nixtla/neuralforecast/pull/1877) in Nixtla/neuralforecast
+- [fix\(records\): count prose alongside tool calls in client output length](https://github.com/ai-dynamo/aiperf/pull/1935) in ai-dynamo/aiperf
+- [fix: filter self-matches independently for each retrieval query](https://github.com/embeddings-benchmark/mteb/pull/6611) in embeddings-benchmark/mteb
+- [feat\(judges\): support local and remote model services](https://github.com/hector2394/faultbook/pull/27) in hector2394/faultbook
 
 ### Merged pull requests
 
