@@ -39,24 +39,24 @@ Two agents answer **42 MWh** after a failed lookup. One retries and finds a read
 
 ### Opened pull requests
 
-- [fix\(workspace\): open private Windows projects and verify both installs](https://github.com/hector2394/faultbook/pull/30) in hector2394/faultbook
-- [feat\(images\): review object counts and check for missed detections offline](https://github.com/hector2394/faultbook/pull/29) in hector2394/faultbook
-- [build: set the release version to 1.1.0](https://github.com/hector2394/faultbook/pull/28) in hector2394/faultbook
-- [\[BugFix\] Use the replay generator for hindsight goal sampling](https://github.com/pytorch/rl/pull/4988) in pytorch/rl
+- [Verify private retrieval and the ingestion worker before rollout](https://github.com/hector2394/StudyAgent/pull/77) in hector2394/StudyAgent
+- [Measure document instructions separately from answer accuracy](https://github.com/hector2394/StudyAgent/pull/76) in hector2394/StudyAgent
+- [fix: report missing submodel queries before hybrid fusion](https://github.com/embeddings-benchmark/mteb/pull/6644) in embeddings-benchmark/mteb
+- [Follow a private PDF from upload to saved flashcards](https://github.com/hector2394/StudyAgent/pull/75) in hector2394/StudyAgent
 
 ### Merged pull requests
 
-- [fix\(workspace\): open private Windows projects and verify both installs](https://github.com/hector2394/faultbook/pull/30) in hector2394/faultbook
-- [fix: filter self-matches independently for each retrieval query](https://github.com/embeddings-benchmark/mteb/pull/6611) in embeddings-benchmark/mteb
-- [feat\(images\): review object counts and check for missed detections offline](https://github.com/hector2394/faultbook/pull/29) in hector2394/faultbook
-- [build: set the release version to 1.1.0](https://github.com/hector2394/faultbook/pull/28) in hector2394/faultbook
+- [\[BugFix\] Pass the MATH reference as gold to math-verify](https://github.com/pytorch/rl/pull/4991) in pytorch/rl
+- [docs\(install\): point the quickstart to faultbook 1.1.0](https://github.com/hector2394/faultbook/pull/33) in hector2394/faultbook
+- [docs\(upgrade\): explain the database upgrade in 1.1.0](https://github.com/hector2394/faultbook/pull/31) in hector2394/faultbook
+- [test\(import\): isolate the confirmation request during recovery](https://github.com/hector2394/faultbook/pull/32) in hector2394/faultbook
 
 ### Own projects
 
+- Updated [hector2394/StudyAgent](https://github.com/hector2394/StudyAgent)
 - Updated [hector2394/faultbook](https://github.com/hector2394/faultbook)
 - Updated [hector2394/hotpotqa-negative-sampling](https://github.com/hector2394/hotpotqa-negative-sampling)
 - Created [hector2394/hotpotqa-negative-sampling](https://github.com/hector2394/hotpotqa-negative-sampling)
-- Created [hector2394/faultbook](https://github.com/hector2394/faultbook)
 
 <!-- activity:end -->
 
