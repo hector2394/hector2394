@@ -39,24 +39,24 @@ Two agents answer **42 MWh** after a failed lookup. One retries and finds a read
 
 ### Opened pull requests
 
-- [fix: weight validation losses by the number of windows](https://github.com/Nixtla/neuralforecast/pull/1877) in Nixtla/neuralforecast
-- [fix\(records\): count prose alongside tool calls in client output length](https://github.com/ai-dynamo/aiperf/pull/1935) in ai-dynamo/aiperf
-- [fix: filter self-matches independently for each retrieval query](https://github.com/embeddings-benchmark/mteb/pull/6611) in embeddings-benchmark/mteb
-- [feat\(judges\): support local and remote model services](https://github.com/hector2394/faultbook/pull/27) in hector2394/faultbook
+- [feat\(images\): review object counts and check for missed detections offline](https://github.com/hector2394/faultbook/pull/29) in hector2394/faultbook
+- [build: set the release version to 1.1.0](https://github.com/hector2394/faultbook/pull/28) in hector2394/faultbook
+- [\[BugFix\] Use the replay generator for hindsight goal sampling](https://github.com/pytorch/rl/pull/4988) in pytorch/rl
+- [fix: stop evaluation when the recorded session is missing](https://github.com/google/adk-js/pull/1756) in google/adk-js
 
 ### Merged pull requests
 
-- [build: release faultbook 1.0.0 with a reproducible ADK case study](https://github.com/hector2394/faultbook/pull/24) in hector2394/faultbook
-- [build: set the release version to 0.3.0](https://github.com/hector2394/faultbook/pull/23) in hector2394/faultbook
-- [feat\(judges\): compare two frozen judges in one blind test](https://github.com/hector2394/faultbook/pull/22) in hector2394/faultbook
-- [docs: report the first live paid judge check](https://github.com/hector2394/faultbook/pull/21) in hector2394/faultbook
+- [build: set the release version to 1.1.0](https://github.com/hector2394/faultbook/pull/28) in hector2394/faultbook
+- [feat\(judges\): support local and remote model services](https://github.com/hector2394/faultbook/pull/27) in hector2394/faultbook
+- [feat\(comparison\): compare saved runs and validate judge results](https://github.com/hector2394/faultbook/pull/26) in hector2394/faultbook
+- [perf\(review\): speed up local review and keep evidence in reach](https://github.com/hector2394/faultbook/pull/25) in hector2394/faultbook
 
 ### Own projects
 
 - Updated [hector2394/faultbook](https://github.com/hector2394/faultbook)
+- Updated [hector2394/hotpotqa-negative-sampling](https://github.com/hector2394/hotpotqa-negative-sampling)
+- Created [hector2394/hotpotqa-negative-sampling](https://github.com/hector2394/hotpotqa-negative-sampling)
 - Created [hector2394/faultbook](https://github.com/hector2394/faultbook)
-- Updated [hector2394/ArkLogs](https://github.com/hector2394/ArkLogs)
-- Updated [hector2394/StudyAgent](https://github.com/hector2394/StudyAgent)
 
 <!-- activity:end -->
 
