@@ -39,17 +39,17 @@ Two agents answer **42 MWh** after a failed lookup. One retries and finds a read
 
 ### Opened pull requests
 
-- [Verify private retrieval and the ingestion worker before rollout](https://github.com/hector2394/StudyAgent/pull/77) in hector2394/StudyAgent
-- [Measure document instructions separately from answer accuracy](https://github.com/hector2394/StudyAgent/pull/76) in hector2394/StudyAgent
-- [fix: report missing submodel queries before hybrid fusion](https://github.com/embeddings-benchmark/mteb/pull/6644) in embeddings-benchmark/mteb
-- [Follow a private PDF from upload to saved flashcards](https://github.com/hector2394/StudyAgent/pull/75) in hector2394/StudyAgent
+- [Start the evaluation and MCP commands on Node 20](https://github.com/hector2394/StudyAgent/pull/91) in hector2394/StudyAgent
+- [Verify local MCP searches and document POSIX client setup](https://github.com/hector2394/StudyAgent/pull/90) in hector2394/StudyAgent
+- [Check whether answers follow changes to the selected PDF](https://github.com/hector2394/StudyAgent/pull/89) in hector2394/StudyAgent
+- [Verify private PDF retrieval against a disposable Supabase stack](https://github.com/hector2394/StudyAgent/pull/88) in hector2394/StudyAgent
 
 ### Merged pull requests
 
+- [Pin the updated checkout, Node, uv and artifact actions](https://github.com/hector2394/StudyAgent/pull/86) in hector2394/StudyAgent
+- [Update the evaluation dependencies and preserve Ragas judge sampling](https://github.com/hector2394/StudyAgent/pull/84) in hector2394/StudyAgent
+- [Update the application and test dependencies for Node 20 and 22](https://github.com/hector2394/StudyAgent/pull/83) in hector2394/StudyAgent
 - [\[BugFix\] Pass the MATH reference as gold to math-verify](https://github.com/pytorch/rl/pull/4991) in pytorch/rl
-- [docs\(install\): point the quickstart to faultbook 1.1.0](https://github.com/hector2394/faultbook/pull/33) in hector2394/faultbook
-- [docs\(upgrade\): explain the database upgrade in 1.1.0](https://github.com/hector2394/faultbook/pull/31) in hector2394/faultbook
-- [test\(import\): isolate the confirmation request during recovery](https://github.com/hector2394/faultbook/pull/32) in hector2394/faultbook
 
 ### Own projects
 
