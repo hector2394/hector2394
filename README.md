@@ -39,22 +39,22 @@ Two agents answer **42 MWh** after a failed lookup. One retries and finds a read
 
 ### Opened pull requests
 
-- [Start the evaluation and MCP commands on Node 20](https://github.com/hector2394/StudyAgent/pull/91) in hector2394/StudyAgent
-- [Verify local MCP searches and document POSIX client setup](https://github.com/hector2394/StudyAgent/pull/90) in hector2394/StudyAgent
-- [Check whether answers follow changes to the selected PDF](https://github.com/hector2394/StudyAgent/pull/89) in hector2394/StudyAgent
-- [Verify private PDF retrieval against a disposable Supabase stack](https://github.com/hector2394/StudyAgent/pull/88) in hector2394/StudyAgent
+- [fix\(import\): keep reserved questions hidden in partial handoff exports](https://github.com/hector2394/faultbook/pull/36) in hector2394/faultbook
+- [fix\(judges\): read ADK handoffs and tool calls without an ID](https://github.com/hector2394/faultbook/pull/35) in hector2394/faultbook
+- [feat\(judges\): catch unsupported numbers and runs without a reply](https://github.com/hector2394/faultbook/pull/34) in hector2394/faultbook
+- [fix\(eval\): count Unicode words in response match scores](https://github.com/google/adk-js/pull/1767) in google/adk-js
 
 ### Merged pull requests
 
-- [Pin the updated checkout, Node, uv and artifact actions](https://github.com/hector2394/StudyAgent/pull/86) in hector2394/StudyAgent
-- [Update the evaluation dependencies and preserve Ragas judge sampling](https://github.com/hector2394/StudyAgent/pull/84) in hector2394/StudyAgent
-- [Update the application and test dependencies for Node 20 and 22](https://github.com/hector2394/StudyAgent/pull/83) in hector2394/StudyAgent
-- [\[BugFix\] Pass the MATH reference as gold to math-verify](https://github.com/pytorch/rl/pull/4991) in pytorch/rl
+- [fix: report missing submodel queries before hybrid fusion](https://github.com/embeddings-benchmark/mteb/pull/6644) in embeddings-benchmark/mteb
+- [fix\(import\): keep reserved questions hidden in partial handoff exports](https://github.com/hector2394/faultbook/pull/36) in hector2394/faultbook
+- [fix\(judges\): read ADK handoffs and tool calls without an ID](https://github.com/hector2394/faultbook/pull/35) in hector2394/faultbook
+- [feat\(judges\): catch unsupported numbers and runs without a reply](https://github.com/hector2394/faultbook/pull/34) in hector2394/faultbook
 
 ### Own projects
 
-- Updated [hector2394/StudyAgent](https://github.com/hector2394/StudyAgent)
 - Updated [hector2394/faultbook](https://github.com/hector2394/faultbook)
+- Updated [hector2394/StudyAgent](https://github.com/hector2394/StudyAgent)
 - Updated [hector2394/hotpotqa-negative-sampling](https://github.com/hector2394/hotpotqa-negative-sampling)
 - Created [hector2394/hotpotqa-negative-sampling](https://github.com/hector2394/hotpotqa-negative-sampling)
 
