@@ -39,10 +39,10 @@ Two agents answer **42 MWh** after a failed lookup. One retries and finds a read
 
 ### Opened pull requests
 
+- [feat: verify measurements and flag duplicate imports](https://github.com/hector2394/faultbook/pull/37) in hector2394/faultbook
 - [fix\(memory\): isolate stored events from session and search result edits](https://github.com/google/adk-js/pull/1774) in google/adk-js
 - [\[BugFix\] Resolve nested action keys in Tokenizer input specs](https://github.com/pytorch/rl/pull/5023) in pytorch/rl
 - [fix\(losses\): match sampled quantiles to the embedding dtype](https://github.com/Nixtla/neuralforecast/pull/1888) in Nixtla/neuralforecast
-- [fix: exclude zero-weight models from hybrid score fusion](https://github.com/embeddings-benchmark/mteb/pull/6675) in embeddings-benchmark/mteb
 
 ### Merged pull requests
 
