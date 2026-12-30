@@ -53,8 +53,8 @@ Two agents answer **42 MWh** after a failed lookup. One retries and finds a read
 
 ### Own projects
 
-- Updated [hector2394/faultbook](https://github.com/hector2394/faultbook)
 - Updated [hector2394/StudyAgent](https://github.com/hector2394/StudyAgent)
+- Updated [hector2394/faultbook](https://github.com/hector2394/faultbook)
 - Updated [hector2394/hotpotqa-negative-sampling](https://github.com/hector2394/hotpotqa-negative-sampling)
 - Created [hector2394/hotpotqa-negative-sampling](https://github.com/hector2394/hotpotqa-negative-sampling)
 
