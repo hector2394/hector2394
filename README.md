@@ -46,10 +46,10 @@ Two agents answer **42 MWh** after a failed lookup. One retries and finds a read
 
 ### Merged pull requests
 
+- [TYP: Support Boolean sequences and arrays in Index\[bool\] comparisons](https://github.com/pandas-dev/pandas-stubs/pull/2210) in pandas-dev/pandas-stubs
 - [fix: keep FAISS document IDs aligned after a rejected batch](https://github.com/embeddings-benchmark/mteb/pull/6656) in embeddings-benchmark/mteb
 - [fix: report missing submodel queries before hybrid fusion](https://github.com/embeddings-benchmark/mteb/pull/6644) in embeddings-benchmark/mteb
 - [fix\(import\): keep reserved questions hidden in partial handoff exports](https://github.com/hector2394/faultbook/pull/36) in hector2394/faultbook
-- [fix\(judges\): read ADK handoffs and tool calls without an ID](https://github.com/hector2394/faultbook/pull/35) in hector2394/faultbook
 
 ### Own projects
 
